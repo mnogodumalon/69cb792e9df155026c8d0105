@@ -1,0 +1,1 @@
+- Testerfassung (testerfassung): titel[string/text], beschreibung[string/textarea], status[lookup/radio], prioritaet[lookup/select], testdatum[date/date], verantwortlicher_vorname[string/text], verantwortlicher_nachname[string/text], anmerkungen[string/textarea]
